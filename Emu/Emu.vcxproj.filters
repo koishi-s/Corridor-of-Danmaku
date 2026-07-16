@@ -1,0 +1,278 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\core">
+      <UniqueIdentifier>{24B9B113-F7BB-4E2C-9A6E-204A1B702001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\states">
+      <UniqueIdentifier>{2B9AF540-40B0-4C9B-A523-4E2DABEB088C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\util">
+      <UniqueIdentifier>{33698B89-7DB4-4D76-9267-0E9EAE419E6B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\entities">
+      <UniqueIdentifier>{DCCED143-EA23-4BA6-940F-C65D7E5F79CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\core">
+      <UniqueIdentifier>{840C6F19-4815-4119-855A-B3480F87651D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\states">
+      <UniqueIdentifier>{75E3410D-F96C-406C-B2D1-285C5F995BB0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\util">
+      <UniqueIdentifier>{57135F79-0F79-4F19-8252-83BF2F2D0288}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\entities">
+      <UniqueIdentifier>{AAB38D14-F289-4DB0-9106-C8C99B72152F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="旧测试文件">
+      <UniqueIdentifier>{6A4170E9-8B26-406E-B558-EB2721633511}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\entities\BossEnemy.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\Bullet.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\BulletEmitter.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\BluePointManager.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\BreakEffectManager.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\GreenPointManager.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\LargeFairyEnemy.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\Player.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\PlayerBomb.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\PlayerWeapon.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\SmallFairyEnemy.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\WispEnemy.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\entities\YinYangEnemy.cpp">
+      <Filter>源文件\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Game.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\GameState.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\InputManager.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\SaveData.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\SoundManager.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\StateStack.cpp">
+      <Filter>源文件\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\EndingState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\GameOverState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\LoadingState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\ManualState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\MenuState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\MusicRoomState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\OptionState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\PauseState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\PlayDataState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\PlayState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states\PracticeState.cpp">
+      <Filter>源文件\states</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\Collision.cpp">
+      <Filter>源文件\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\MathUtil.cpp">
+      <Filter>源文件\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\Random.cpp">
+      <Filter>源文件\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\Timer.cpp">
+      <Filter>源文件\util</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\entities\BossEnemy.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\Bullet.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\BulletEmitter.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\BluePointManager.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\BreakEffectManager.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\GreenPointManager.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\LargeFairyEnemy.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\Player.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\PlayerBomb.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\PlayerWeapon.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\SmallFairyEnemy.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\WispEnemy.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\entities\YinYangEnemy.h">
+      <Filter>头文件\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Constants.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Game.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\GameMetrics.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\GameSettings.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\GameState.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\InputManager.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\ResourceManager.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\SaveData.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\SoundManager.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\StateStack.h">
+      <Filter>头文件\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\EndingState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\GameOverState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\LoadingState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\ManualState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\MenuState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\MusicRoomState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\OptionState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\PauseState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\PlayDataState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\PlayState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\states\PracticeState.h">
+      <Filter>头文件\states</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\Collision.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\MathUtil.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\Random.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\ConfirmFlash.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\UIBackground.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\Timer.h">
+      <Filter>头文件\util</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="test.cpp">
+      <Filter>旧测试文件</Filter>
+    </None>
+  </ItemGroup>
+</Project>
